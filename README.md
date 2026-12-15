@@ -31,6 +31,8 @@ https://go-together-front-lyart.vercel.app/
 
 # なぜこのサービスを作りたいのか？
 
+計画をスムーズに立てられるようにするため
+
 # 使用技術
 
 バックエンド
